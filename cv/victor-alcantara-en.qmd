@@ -1,0 +1,135 @@
+---
+title: ""
+lang: en
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    papersize: a4
+    fontsize: 10pt
+    mainfont: Latin Modern Roman
+    geometry: [top=18mm, bottom=18mm, left=18mm, right=18mm]
+    colorlinks: true
+    classoption: dvipsnames
+    urlcolor: RoyalBlue
+    linkcolor: RoyalBlue
+    toc: false
+    number-sections: false
+    include-in-header: cv-style.tex
+    keep-tex: false
+---
+
+```{=latex}
+\begin{center}
+{\LARGE\scshape VICTOR GABRIEL ALCANTARA}\\[5pt]
+\href{mailto:victorgalcantara@usp.br}{victorgalcantara@usp.br} $|$ \href{https://orcid.org/0000-0001-8846-9652}{ORCID} $|$ \href{https://lattes.cnpq.br/6579920249803712}{Lattes} $|$ \href{https://scholar.google.com/citations?user=sXQiaRkAAAAJ}{Scholar}\\[3pt]
+\href{https://www.linkedin.com/in/victorgalcantara/}{LinkedIn} $|$ \href{https://github.com/victorgalcantara}{GitHub}
+\end{center}
+\begin{flushright}\small Updated November 2026\end{flushright}
+```
+
+# PROFILE
+
+I am a PhD candidate in Sociology at the University of São Paulo and a Vocational Education Specialist in the Assessment Unit at SENAI-SP. My research brings together social stratification, educational inequalities and data analysis.
+
+# PROFESSIONAL EXPERIENCE
+
+```{=latex}
+\cventry{Vocational Education Specialist · SENAI-SP}{06/2025–present}{Educational assessment, institutional surveys, indicators and data governance.}
+```
+
+```{=latex}
+\cventry{Novo PAR · educational indicators}{2025–2026}{Member of the data team for the Articulated Action Plan, contributing analyses for educational diagnosis and planning.}
+```
+
+```{=latex}
+\cventry{Social Information Consortium · USP}{09/2023–05/2025}{Research support, dataset documentation and analytical briefs.}
+```
+
+```{=latex}
+\cventry{Consulting and applied research}{2022–2025}{OEI (2024–2025), Cenpec (2024–2025), Adai (2023–2024) and Aedas (2023). Research design, statistical analysis, indicators and reporting.}
+```
+
+# EDUCATION
+
+```{=latex}
+\cventry{PhD in Sociology}{03/2022–present}{Universidade de São Paulo (USP). Advisor: Murillo Marschner Alves de Brito. Co-advisor: Adriano Souza Senkevics.}
+```
+
+```{=latex}
+\cventry{MBA in Data Science and Analytics}{11/2022–08/2024}{USP / ESALQ. Indicador de Infraestrutura Escolar para escolas brasileiras.}
+```
+
+```{=latex}
+\cventry{MA in Sociology}{03/2020–02/2022}{Universidade Federal do Rio de Janeiro (UFRJ). Advisor: Celi Scalon. Co-advisor: Fernando Tavares Júnior.}
+```
+
+```{=latex}
+\cventry{Teaching degree in Social Sciences}{03/2016–02/2020}{Universidade Federal do Rio de Janeiro (UFRJ). Summa Cum Laude academic distinction.}
+```
+
+# PEER-REVIEWED ARTICLES
+
+Tales Mançano; Victor Gabriel Alcantara (2026). **[Quem faz Iniciação Científica? Um estudo sobre as desigualdades socioeconômicas no acesso à Iniciação Científica FFLCH-USP (2010-2022)](https://doi.org/10.15448/2178-5694.2026.1.48117)**. *Conversas & Controvérsias, 13(1), e48117.*
+
+Victor Gabriel Alcantara (2025). **[Indicador de infraestrutura escolar para escolas brasileiras](https://doi.org/10.18222/eae.v36.11835)**. *Estudos em Avaliação Educacional, 36, e11835.*
+
+Adriano Souza Senkevics; Victor Gabriel Alcantara (2024). **[Nivelando por baixo: Pandemia e queda de aprendizado no ensino fundamental](https://doi.org/10.18222/eae.v35.10525)**. *Estudos em Avaliação Educacional, 35, e10525.*
+
+Celi Scalon; Fernando Tavares Júnior; Victor Gabriel Alcantara (2023). **[Origem social e desempenho escolar nos anos finais do Ensino Fundamental (2013-2019)](https://doi.org/10.12957/irei.2022.73131)**. *Interseções, 24(3). Published in 2023.*
+
+Victor Gabriel Alcantara da Silva (2022). **[Livros Didáticos de Sociologia: o desafio da recontextualização](https://revistas.ufrj.br/index.php/habitus/article/view/51346)**. *Habitus, 18(1).*
+
+# BOOK CHAPTERS
+
+Celi Scalon; Fernando Tavares Júnior; Victor Gabriel Alcantara (2025). **[Expansão educacional e efeitos de classe: análise do desempenho escolar ao final do ensino fundamental](https://doi.org/10.15448/1832.2)**. *Expansão Educacional, Desigualdades e Estratificação Social. EdiPUCRS, pp. 39–65.*
+
+# WORK IN PROGRESS
+
+**Schools and stratification: the role of schools in access to higher education.** PhD research in Sociology at USP. I examine the transition from upper secondary to higher education and the role of schools in the distribution of opportunities, using longitudinal data and multilevel models.
+
+**Upper secondary education provision and Novo PAR.** A study of educational provision and its association with educational outcomes, combining indicators of infrastructure, school organisation and social context.
+
+**[Archived preliminary version](https://zenodo.org/records/10987891).** Indicador de Infraestrutura Escolar para escolas brasileiras (2024). Earlier version of the article published in 2025.
+
+# ANALYTICAL BRIEFS · CIS/USP
+
+**2024.** [Visões da desigualdade no Brasil](https://zenodo.org/records/13769404). Victor Gabriel Alcantara.
+
+**2024.** [Série histórica de eleições para prefeitura de São Paulo](https://doi.org/10.5281/zenodo.11088231). Victor Gabriel Alcantara; E. Martins.
+
+**2024.** [Pesquisa Dimensões Sociais das Desigualdades](https://doi.org/10.5281/zenodo.11088222). Victor Gabriel Alcantara.
+
+**2023.** [Nível Socioeconômico das escolas brasileiras](https://doi.org/10.5281/zenodo.11087600). Victor Gabriel Alcantara.
+
+# TEACHING
+
+**[Programming and data analysis with R](https://github.com/victorgalcantara/R-Intro).** Teaching materials to develop independence in importing, cleaning, analysing, visualising and communicating data.
+
+- 2024. CePPI / Universidade Federal de Minas Gerais. Webscraping; Text Mining.
+- 2024. Universidade de São Paulo. Política VI (Políticas Públicas); Sociologia da Educação.
+- 2023. Universidade de São Paulo. Metodologia I para Ciências Sociais.
+- 2023. Meios Empresa Jr de Ciências Sociais. Análise de Dados com R.
+- 2017. Universidade Federal do Rio de Janeiro. Introdução à Sociologia.
+
+# MEDIA AND OUTREACH
+
+**2024.** [Desigualdades étnico-raciais no município de Cotia-SP, Brasil](https://www.jornalcotidiano.com.br/noticia/3479/desigualdades-raciais-no-municpio-de-cotia). Cotidiano: o jornal de Cotia. Authored article.
+
+**2024.** [A cauda longa da pandemia](https://oglobo.globo.com/economia/ricardo-henriques/coluna/2024/04/a-cauda-longa-da-pandemia.ghtml). Ricardo Henriques · O Globo. Research coverage.
+
+**2023.** [Pandemia nivelou por baixo o ensino](https://oglobo.globo.com/brasil/coluna/2023/08/pandemia-nivelou-por-baixo-o-ensino.ghtml). Antônio Gois · O Globo. Research coverage.
+
+# SELECTED ADDITIONAL TRAINING
+
+- 2025. Summer School on Socioeconomic Inequality and Mobility. LSE, Stone Center / UC, Ipea (40 h).
+- 2023. Ciência de Dados nas Ciências Sociais. Fundação Getulio Vargas (12 h).
+- 2022. Tools for Reproducibility in Data Intensive Social Science Projects. Fundação Getulio Vargas (22 h).
+
+# METHODS AND TOOLS
+
+R, statistical modelling, longitudinal and multilevel analysis, indicator development, data visualisation, dashboards and reproducible research. Basic Python.
+
+# LANGUAGES
+
+Portuguese; English (Duolingo English Test: 125); French (B2 certification).

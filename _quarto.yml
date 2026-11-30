@@ -1,0 +1,21 @@
+project:
+  type: default
+  output-dir: _site
+  render:
+    - index.qmd
+    - en.qmd
+    - fr.qmd
+  resources:
+    - assets/
+    - cv/*.pdf
+    - .nojekyll
+format:
+  html:
+    theme: none
+    css: assets/style.css
+    title-block-style: none
+    anchor-sections: false
+    toc: false
+    html-math-method: plain
+    include-after-body:
+      text: '<script src="assets/site.js"></script>'
